@@ -18,3 +18,6 @@ original/
 
 # RStudio project state
 .Rproj.user/
+
+# Rendering README.qmd writes the report here too; the tracked copy is report/.
+/coppock_2021_report.pdf
