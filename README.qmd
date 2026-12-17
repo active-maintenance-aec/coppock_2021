@@ -7,6 +7,15 @@ format:
     toc: true
   pdf:
     output-file: coppock_2021_report.pdf
+    # Long file names in inline code have no break points, so they ran past the margin:
+    # allow a line break after every underscore, and let URLs break anywhere.
+    include-in-header:
+      text: |
+        \usepackage{xurl}
+        \let\oldunderscore\_
+        \renewcommand{\_}{\oldunderscore\allowbreak}
+        \setlength{\emergencystretch}{3em}
+        \tolerance=1000
     toc: true
     toc-depth: 2
     number-sections: true
@@ -594,9 +603,10 @@ gt |>
   ) |>
   latex_only(\(k) k |>
     kable_styling(latex_options = c("hold_position", "repeat_header"), font_size = 6) |>
-    column_spec(2, width = "4.5cm") |>
-    column_spec(3, width = "2.3cm") |>
-    column_spec(4, width = "2.3cm"))
+    column_spec(2, width = "4cm") |>
+    column_spec(3, width = "2cm") |>
+    column_spec(4, width = "2cm") |>
+    column_spec(6, width = "2cm"))
 ```
 
 The rewrite and the deposited data give the same answer to every claim, which they should: both read the same seven deposited CSV files, and the previous section measures how closely. Two of the three failures sit in the chapter's prose and no rewrite of the code can repair them; the third sits in the deposited script, where the published figure carries a label the code does not produce.

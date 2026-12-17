@@ -835,22 +835,22 @@ label the code does not produce.
 
 | Item      | Value                  |
 |:----------|:-----------------------|
-| R version | 4.6.2                  |
+| R version | 4.6.1                  |
 | Platform  | aarch64-apple-darwin23 |
-| Date run  | 2026-11-13             |
+| Date run  | 2026-12-16             |
 
-| Package       | Version |
-|:--------------|:--------|
-| tidyverse     | 2.0.0   |
-| dplyr         | 1.2.1   |
-| ggplot2       | 4.0.3   |
-| tidyr         | 1.3.2   |
-| estimatr      | 2.0.1   |
-| broom         | 1.0.13  |
-| margins       | 0.3.28  |
-| DeclareDesign | 2.0.0   |
-| randomizr     | 2.0.1   |
-| fabricatr     | 2.0.0   |
-| here          | 1.0.2   |
+| Package       | Version    |
+|:--------------|:-----------|
+| tidyverse     | 2.0.0      |
+| dplyr         | 1.2.1      |
+| ggplot2       | 4.0.3      |
+| tidyr         | 1.3.2      |
+| estimatr      | 2.0.1.9000 |
+| broom         | 1.0.13     |
+| margins       | 0.3.28     |
+| DeclareDesign | 2.0.0      |
+| randomizr     | 2.0.1      |
+| fabricatr     | 2.0.0      |
+| here          | 1.0.2      |
 
 Package versions used for the run behind this report.
